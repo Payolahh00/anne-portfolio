@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anne Portfolio | Web Apps Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="brand">
+        <h1>Anne</h1>
+      </div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#live">Live Demo</a>
+        <a href="#inspire">UI Palette</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inspire" class="section cards">
+        <h2>Live UI Palette</h2>
+        <div class="color-grid">
+          <div class="color-swatch" data-label="#be4b7b" style="--sw:#be4b7b"></div>
+          <div class="color-swatch" data-label="#7a3f96" style="--sw:#7a3f96"></div>
+          <div class="color-swatch" data-label="#20639b" style="--sw:#20639b"></div>
+          <div class="color-swatch" data-label="#2a9d8f" style="--sw:#2a9d8f"></div>
+          <div class="color-swatch" data-label="#e76f51" style="--sw:#e76f51"></div>
+          <div class="color-swatch" data-label="#3a86ff" style="--sw:#3a86ff"></div>
+        </div>
+      </section>
+
+      <section id="projects" class="section cards">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <a href="https://github.com/Payolahh00/calculator" target="_blank" rel="noreferrer">
+              <img class="card-img" src="https://images.unsplash.com/photo-1587145820266-a5951ee6f620?w=400&h=200&fit=crop" alt="Calculator UI">
+            </a>
+            <h3>Calculator</h3>
+            <p>A functional calculator app built with HTML, CSS and JavaScript.</p>
+            <div class="actions">
+              <button data-app="calculator">Run in Viewer</button>
+              <a class="button external" href="apps/calculator/index.html" target="_blank" rel="noreferrer">Open Full</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <a href="https://github.com/Payolahh00/calculator/tree/main/weather" target="_blank" rel="noreferrer">
+              <img class="card-img" src="https://images.unsplash.com/photo-1592210454359-9043f067919b?w=400&h=200&fit=crop" alt="Weather app interface">
+            </a>
+            <h3>Weather</h3>
+            <p>A weather app that displays real-time forecasts and conditions.</p>
+            <div class="actions">
+              <button data-app="weather">Run in Viewer</button>
+              <a class="button external" href="apps/weather/index.html" target="_blank" rel="noreferrer">Open Full</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <a href="https://github.com/Payolahh00/calculator/tree/main/games" target="_blank" rel="noreferrer">
+              <img class="card-img" src="https://images.unsplash.com/photo-1611996575749-79a3a250f948?w=400&h=200&fit=crop" alt="Tic Tac Toe">
+            </a>
+            <h3>Games</h3>
+            <p>A collection of fun browser-based games to play.</p>
+            <div class="actions">
+              <button data-app="games">Run in Viewer</button>
+              <a class="button external" href="apps/games/index.html" target="_blank" rel="noreferrer">Open Full</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="live" class="section live-viewer">
+        <h2>Live Demo</h2>
+        <div class="viewer-panel">
+          <div class="viewer-header">
+            <span id="viewer-name">Calculator</span>
+            <small>Local preview iframe + direct link</small>
+          </div>
+          <iframe id="appFrame" src="apps/calculator/index.html" title="Live App Viewer" sandbox="allow-forms allow-scripts allow-same-origin allow-popups"></iframe>
+          <div class="viewer-footer">
+            <a id="viewer-link" href="apps/calculator/index.html" target="_blank" rel="noreferrer">Open in new tab</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer id="contact" class="footer">
+      <div>
+        <h3>Contact</h3>
+        <p>GitHub: <a href="https://github.com/Payolahh00" target="_blank" rel="noreferrer">@Payolahh00</a></p>
+        <p>Built with HTML, CSS, JS, and public API content.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
